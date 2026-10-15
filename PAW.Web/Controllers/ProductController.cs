@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using PAW.Web.Models;
 using PAW.Web.Services;
@@ -11,10 +11,8 @@ namespace PAW.Web.Controllers
         private readonly ILogger<ProductController> _logger;
 
         public ProductController(
-            IProductService productService, 
-            IExchangeRateService exchangeRateService, 
+            IProductService productService,
             ILogger<ProductController> logger)
-            : base(exchangeRateService)
         {
             _productService = productService;
             _logger = logger;
@@ -24,9 +22,8 @@ namespace PAW.Web.Controllers
         {
             var viewModel = new ProductViewModel
             {
-                Products = await _productService.GetProductsAsync(),
-                TipoCambio = base.TipoCambio
-            };  
+                Products = await _productService.GetProductsAsync()
+            };
             return View(viewModel);
         }
 

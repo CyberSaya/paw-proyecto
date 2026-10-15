@@ -1,4 +1,4 @@
-using System.Diagnostics;
+﻿using System.Diagnostics;
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using PAW.Web.Models;
@@ -10,28 +10,19 @@ namespace PAW.Web.Controllers
     {
         private readonly ILogger<HomeController> _logger;
 
-        public HomeController(IExchangeRateService exchangeRateService, ILogger<HomeController> logger)
-            : base(exchangeRateService)
+        public HomeController(ILogger<HomeController> logger)
         {
             _logger = logger;
         }
 
-        public async Task<IActionResult> Index()
+        public IActionResult Index()
         {
-            var viewModel = new HomeViewModel
-            {
-                TipoCambio = base.TipoCambio
-            };
-            return View(viewModel);
+            return View(new HomeViewModel());
         }
 
-        public async Task<IActionResult> Privacy()
+        public IActionResult Privacy()
         {
-            var viewModel = new HomeViewModel
-            {
-                TipoCambio = base.TipoCambio
-            };
-            return View(viewModel);
+            return View(new HomeViewModel());
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
