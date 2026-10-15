@@ -1,11 +1,13 @@
-﻿@model ProductViewModel
+﻿
+    @model ProductViewModel
 @{
     ViewData["Title"] = "Product Page";
 }
 
 <div class="container mt-4">
 
-    @await Html.PartialAsync("ExchangeRate", Model.TipoCambio)
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>Products</h2>
 
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h2>Products</h2>
