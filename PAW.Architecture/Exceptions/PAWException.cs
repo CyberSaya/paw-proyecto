@@ -25,7 +25,7 @@ public class PAWException : Exception
     /// Initializes a new instance of the <see cref="PAWException"/> class with a specified inner exception.
     /// </summary>
     /// <param name="ex">The inner exception that caused this exception.</param>
-    public PAWException(Exception ex)
+    public PAWException(Exception ex) : base(ex.Message, ex)
     {
         exception = ex;
     }
