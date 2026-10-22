@@ -1,0 +1,6 @@
+@PAW.MinimalAPI_HostAddress = http://localhost:5009
+
+GET {{PAW.MinimalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

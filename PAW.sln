@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36212.18 d17.14
+VisualStudioVersion = 17.14.36212.18
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.Web", "PAW.Web\PAW.Web.csproj", "{0F342937-4DAE-42E5-9789-97384BFDACE2}"
 EndProject
@@ -12,6 +12,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.DataAccess", "PAW.DataAccess\PAW.DataAccess.csproj", "{73D1C552-472F-4E46-A34D-B1A19F677D60}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.Architecture", "PAW.Architecture\PAW.Architecture.csproj", "{168DB680-82D5-3A8D-C8CB-420529DB86CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.MinimalAPI", "PAW.MinimalAPI\PAW.MinimalAPI.csproj", "{A4271C56-4987-479D-B919-AEBA4CA725A5}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +41,10 @@ Global
 		{168DB680-82D5-3A8D-C8CB-420529DB86CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{168DB680-82D5-3A8D-C8CB-420529DB86CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{168DB680-82D5-3A8D-C8CB-420529DB86CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4271C56-4987-479D-B919-AEBA4CA725A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4271C56-4987-479D-B919-AEBA4CA725A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4271C56-4987-479D-B919-AEBA4CA725A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4271C56-4987-479D-B919-AEBA4CA725A5}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
