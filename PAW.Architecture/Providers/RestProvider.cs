@@ -39,6 +39,15 @@ public interface IRestProvider
 	/// <param name="content">The content to send in the request body.</param>
 	/// <returns>A task that represents the asynchronous operation, containing the response as a string.</returns>
 	Task<string> PutAsync(string endpoint, string id, string content);
+
+    /// <summary>
+    /// Partially updates a resource asynchronously.
+    /// </summary>
+    /// <param name="endpoint">The endpoint for the PATCH request.</param>
+    /// <param name="id">The ID of the resource to update.</param>
+    /// <param name="content">The fields to change, as JSON.</param>
+    /// <returns>A task that represents the asynchronous operation, containing the response as a string.</returns>
+    Task<string> PatchAsync(string endpoint, string id, string content);
 }
 
 /// <summary>
@@ -109,7 +118,29 @@ public class RestProvider : IRestProvider
 		}
 	}
 
-	/// <summary>
+    ///	/// <summary>
+    /// Partially updates a resource asynchronously.
+    /// </summary>
+    /// <param name="endpoint">The endpoint for the PATCH request.</param>
+    /// <param name="id">The ID of the resource to update.</param>
+    /// <param name="content">The fields to change, as JSON.</param>
+    /// <returns>A task that represents the asynchronous operation, containing the response as a string.</returns>
+    public async Task<string> PatchAsync(string endpoint, string id, string content)
+    {
+        try
+        {
+            var response = await RestProviderHelpers.CreateHttpClient(endpoint)
+                .PatchAsync(id, RestProviderHelpers.CreateContent(content));
+            var result = await RestProviderHelpers.GetResponse(response);
+            return result;
+        }
+        catch (Exception ex)
+        {
+            throw RestProviderHelpers.ThrowError(endpoint, ex);
+        }
+    }
+	
+	///<summary>
 	/// Deletes a resource asynchronously.
 	/// </summary>
 	/// <param name="endpoint">The endpoint for the DELETE request.</param>
