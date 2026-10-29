@@ -1,0 +1,17 @@
+﻿@model PAW.Models.Task
+@{
+    ViewData["Title"] = "Nueva tarea";
+}
+
+<div class="container mt-4" style="max-width: 720px;">
+    <h2>Nueva tarea</h2>
+
+    <partial name="_TaskAlerts" />
+
+    <form asp-action="Create" method="post">
+        <partial name="_TaskForm" model="Model" />
+
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+    </form>
+</div>

@@ -1,0 +1,27 @@
+﻿@model PAW.Models.Task
+@{
+    ViewData["Title"] = "Eliminar tarea";
+}
+
+<div class="container mt-4" style="max-width: 720px;">
+    <h2>Eliminar tarea</h2>
+    <p>¿Seguro que deseas eliminar esta tarea?</p>
+
+    <dl class="row">
+        <dt class="col-sm-3">Id</dt>
+        <dd class="col-sm-9">@Model.Id</dd>
+        <dt class="col-sm-3">Nombre</dt>
+        <dd class="col-sm-9">@Model.Name</dd>
+        <dt class="col-sm-3">Descripción</dt>
+        <dd class="col-sm-9">@Model.Description</dd>
+        <dt class="col-sm-3">Estado</dt>
+        <dd class="col-sm-9">@Model.Status</dd>
+        <dt class="col-sm-3">Fecha límite</dt>
+        <dd class="col-sm-9">@Model.DueDate?.ToString("yyyy-MM-dd")</dd>
+    </dl>
+
+    <form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+        <button type="submit" class="btn btn-danger">Eliminar</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+    </form>
+</div>

@@ -1,0 +1,17 @@
+﻿@model PAW.Models.Task
+@{
+    ViewData["Title"] = "Editar tarea";
+}
+
+<div class="container mt-4" style="max-width: 720px;">
+    <h2>Editar tarea #@Model.Id</h2>
+
+    <partial name="_TaskAlerts" />
+
+    <form asp-action="Edit" asp-route-id="@Model.Id" method="post">
+        <partial name="_TaskForm" model="Model" />
+
+        <button type="submit" class="btn btn-primary">Guardar cambios</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+    </form>
+</div>
