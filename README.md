@@ -9,6 +9,8 @@ Repositorio del proyecto del curso. Cada tarea se entrega como una serie de comm
 | Tarea | Descripción | Tag |
 |---|---|---|
 | Tarea #2 | Tipo de cambio cargado desde `site.js` (no desde el controller), con caché en localStorage (TTL 1 hora) y widget flotante en la esquina superior derecha. | `tarea2` |
+| Tarea #3 | Proyecto `PAW.MinimalAPI` con CRUD de Tasks mediante Minimal API, usando inyección de dependencias (DI/IoC) en lugar del DbContext; pantalla de Tasks en `PAW.Web` con el tipo de cambio. | `tarea3` |
+| Tarea #4 | Pruebas unitarias con MSTest: proyecto `PAW.Tasks` (clase `Sync`) y `PAW.Tasks.Tests` con 15 pruebas (Arrange-Act-Assert, captura de consola con `Console.SetOut`). 15/15 aprobadas. | `tarea4` |
 
 ## Entregas anteriores
 
