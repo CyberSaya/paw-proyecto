@@ -15,6 +15,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.Architecture", "PAW.Arc
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.MinimalAPI", "PAW.MinimalAPI\PAW.MinimalAPI.csproj", "{A4271C56-4987-479D-B919-AEBA4CA725A5}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.Tasks", "PAW.Tasks\PAW.Tasks.csproj", "{A83C30C4-B10A-45ED-9527-7AF7218C2B00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PAW.Tasks.Tests", "PAW.Tasks.Tests\PAW.Tasks.Tests.csproj", "{55B71836-46C8-4738-901C-6814946A93B8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +49,14 @@ Global
 		{A4271C56-4987-479D-B919-AEBA4CA725A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A4271C56-4987-479D-B919-AEBA4CA725A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A4271C56-4987-479D-B919-AEBA4CA725A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A83C30C4-B10A-45ED-9527-7AF7218C2B00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A83C30C4-B10A-45ED-9527-7AF7218C2B00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A83C30C4-B10A-45ED-9527-7AF7218C2B00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A83C30C4-B10A-45ED-9527-7AF7218C2B00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{55B71836-46C8-4738-901C-6814946A93B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{55B71836-46C8-4738-901C-6814946A93B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{55B71836-46C8-4738-901C-6814946A93B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{55B71836-46C8-4738-901C-6814946A93B8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
